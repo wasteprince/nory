@@ -44,21 +44,21 @@
 
 <div align="center">
 
-**[NORY 0.4.25](https://github.com/wasteprince/nory/releases/tag/v0.4.25)** — одна версия для всех платформ
+**[NORY 0.4.26](https://github.com/wasteprince/nory/releases/tag/v0.4.26)** — одна версия для всех платформ
 
 <br>
 
-[![Windows 11](https://img.shields.io/badge/Windows_11-x64-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-windows-x64-setup.exe)
-[![Windows 11 ARM](https://img.shields.io/badge/Windows_11-ARM64-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-windows-arm64-setup.exe)
-[![Windows 10](https://img.shields.io/badge/Windows_10-x64-0078D4?style=for-the-badge&logo=windows10&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-windows10-x64-setup.exe)
+[![Windows 11](https://img.shields.io/badge/Windows_11-x64-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-windows-x64-setup.exe)
+[![Windows 11 ARM](https://img.shields.io/badge/Windows_11-ARM64-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-windows-arm64-setup.exe)
+[![Windows 10](https://img.shields.io/badge/Windows_10-x64-0078D4?style=for-the-badge&logo=windows10&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-windows10-x64-setup.exe)
 
-[![macOS Apple Silicon](https://img.shields.io/badge/macOS-Apple_Silicon-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-macos-arm64.pkg)
-[![macOS Intel](https://img.shields.io/badge/macOS-Intel-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-macos-x86_64.pkg)
-[![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-android.apk)
+[![macOS Apple Silicon](https://img.shields.io/badge/macOS-Apple_Silicon-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-macos-arm64.pkg)
+[![macOS Intel](https://img.shields.io/badge/macOS-Intel-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-macos-x86_64.pkg)
+[![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-android.apk)
 
-[![Ubuntu / Debian](https://img.shields.io/badge/Ubuntu_·_Debian-deb-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.25/nory_0.4.25_amd64.deb)
-[![Fedora](https://img.shields.io/badge/Fedora-rpm-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.25/nory-0.4.25-1.x86_64.rpm)
-[![Arch Linux](https://img.shields.io/badge/Arch_Linux-pkg-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.25/nory-0.4.25-1-x86_64.pkg.tar.zst)
+[![Ubuntu / Debian](https://img.shields.io/badge/Ubuntu_·_Debian-deb-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.26/nory_0.4.26_amd64.deb)
+[![Fedora](https://img.shields.io/badge/Fedora-rpm-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.26/nory-0.4.26-1.x86_64.rpm)
+[![Arch Linux](https://img.shields.io/badge/Arch_Linux-pkg-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)](https://github.com/wasteprince/nory/releases/download/v0.4.26/nory-0.4.26-1-x86_64.pkg.tar.zst)
 
 </div>
 
@@ -66,15 +66,15 @@
 
 | Система | Требования | Файл |
 | :--- | :--- | :--- |
-| **Windows 11** | x64 (Intel, AMD) · сборка 22000+ | [Установщик EXE](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-windows-x64-setup.exe) |
-| **Windows 11 ARM** | ARM64, включая Snapdragon | [Установщик EXE](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-windows-arm64-setup.exe) |
-| **Windows 10** | x64 · 21H2, 22H2, LTSC 2021 (сборка 19044+) | [Установщик EXE](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-windows10-x64-setup.exe) |
-| **macOS** | macOS 26+ · Apple Silicon, включая MacBook Neo | [Установщик PKG](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-macos-arm64.pkg) |
-| **macOS Intel** | macOS 26+ · x86_64 | [Установщик PKG](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-macos-x86_64.pkg) |
-| **Android** | Android 8.0+ · ARM64, ARMv7, x86‑64 | [APK](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-android.apk) |
-| **Ubuntu / Debian** | Ubuntu 24.04+, Debian 13+ · amd64 | [Пакет DEB](https://github.com/wasteprince/nory/releases/download/v0.4.25/nory_0.4.25_amd64.deb) |
-| **Fedora** | Fedora 40+ · x86_64 | [Пакет RPM](https://github.com/wasteprince/nory/releases/download/v0.4.25/nory-0.4.25-1.x86_64.rpm) |
-| **Arch Linux** | x86_64 | [Пакет pkg.tar.zst](https://github.com/wasteprince/nory/releases/download/v0.4.25/nory-0.4.25-1-x86_64.pkg.tar.zst) |
+| **Windows 11** | x64 (Intel, AMD) · сборка 22000+ | [Установщик EXE](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-windows-x64-setup.exe) |
+| **Windows 11 ARM** | ARM64, включая Snapdragon | [Установщик EXE](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-windows-arm64-setup.exe) |
+| **Windows 10** | x64 · 21H2, 22H2, LTSC 2021 (сборка 19044+) | [Установщик EXE](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-windows10-x64-setup.exe) |
+| **macOS** | macOS 26+ · Apple Silicon, включая MacBook Neo | [Установщик PKG](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-macos-arm64.pkg) |
+| **macOS Intel** | macOS 26+ · x86_64 | [Установщик PKG](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-macos-x86_64.pkg) |
+| **Android** | Android 8.0+ · ARM64, ARMv7, x86‑64 | [APK](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-android.apk) |
+| **Ubuntu / Debian** | Ubuntu 24.04+, Debian 13+ · amd64 | [Пакет DEB](https://github.com/wasteprince/nory/releases/download/v0.4.26/nory_0.4.26_amd64.deb) |
+| **Fedora** | Fedora 40+ · x86_64 | [Пакет RPM](https://github.com/wasteprince/nory/releases/download/v0.4.26/nory-0.4.26-1.x86_64.rpm) |
+| **Arch Linux** | x86_64 | [Пакет pkg.tar.zst](https://github.com/wasteprince/nory/releases/download/v0.4.26/nory-0.4.26-1-x86_64.pkg.tar.zst) |
 
 <details>
 <summary><b>Архивы, образы дисков и контрольные суммы</b></summary>
@@ -82,21 +82,23 @@
 
 | Платформа | Другие форматы |
 | :--- | :--- |
-| macOS Apple Silicon | [DMG](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-macos-arm64.dmg) · [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-macos-arm64.zip) |
-| macOS Intel | [DMG](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-macos-x86_64.dmg) · [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-macos-x86_64.zip) |
-| Windows 11 x64 | [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-windows-x64.zip) |
-| Windows 11 ARM64 | [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-windows-arm64.zip) |
-| Windows 10 x64 | [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.25/NORY-0.4.25-windows10-x64.zip) |
+| macOS Apple Silicon | [DMG](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-macos-arm64.dmg) · [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-macos-arm64.zip) |
+| macOS Intel | [DMG](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-macos-x86_64.dmg) · [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-macos-x86_64.zip) |
+| Windows 11 x64 | [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-windows-x64.zip) |
+| Windows 11 ARM64 | [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-windows-arm64.zip) |
+| Windows 10 x64 | [ZIP](https://github.com/wasteprince/nory/releases/download/v0.4.26/NORY-0.4.26-windows10-x64.zip) |
 
 ZIP для Windows предназначен для ручного развёртывания и не устанавливает службу TUN — для обычной установки используйте EXE.
-Контрольные суммы всех файлов: [SHA256SUMS.txt](https://github.com/wasteprince/nory/releases/download/v0.4.25/SHA256SUMS.txt).
+Контрольные суммы всех файлов: [SHA256SUMS.txt](https://github.com/wasteprince/nory/releases/download/v0.4.26/SHA256SUMS.txt).
 
 </details>
 
 > [!TIP]
-> Windows и Linux обновляются сами: NORY проверяет подписанный манифест при запуске. Android с версии 0.4.15 обновляется кнопкой в «Настройках». На macOS установите новую версию поверх старой — подписки и настройки сохранятся.
+> Windows и Linux обновляются сами: NORY проверяет подписанный манифест при запуске. Android с версии 0.4.15 обновляется кнопкой в «Настройках». macOS с версии 0.4.26 обновляется из «Настроек» с вводом пароля администратора; более старую версию один раз обновите вручную, поставив PKG поверх.
 
 ## Что нового
+
+**0.4.26 · все платформы.** macOS обновляется прямо из настроек. Задержка по умолчанию измеряется через прокси, а не ICMP. На Android видны описания серверов.
 
 **0.4.25 · все платформы.** Результат обновления подписки виден на кнопке: галочка или крестик на 4 секунды, без окон. Главный экран стал компактнее.
 
@@ -120,7 +122,7 @@ ZIP для Windows предназначен для ручного развёрт
     </td>
     <td width="50%" valign="top">
       <h3>Серверы</h3>
-      Поиск, флаги стран, протокол и транспорт, просмотр JSON. Проверка задержки по ICMP, TCP или через прокси и выбор самого быстрого сервера.
+      Поиск, флаги стран, протокол и транспорт, просмотр JSON. Проверка задержки через прокси, по TCP или ICMP и выбор самого быстрого сервера.
     </td>
   </tr>
   <tr>
